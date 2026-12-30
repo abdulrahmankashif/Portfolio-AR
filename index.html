@@ -4,69 +4,94 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdul Rehman, full-stack developer in Lahore</title>
-<meta name="description" content="Full-stack developer in Lahore. I maintain and build web apps, dashboards and API integrations with PHP, Node.js, React and Python.">
+<meta name="description" content="Full-stack developer in Lahore. I build web apps, Python projects, dashboards, API integrations and AI chatbots, from scratch or on top of what you already have.">
+<meta name="theme-color" content="#6db0dc">
 <link rel="icon" href="2.png">
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#work">Skip to projects</a>
-<header class="top">
+<header class="top glass">
   <a class="name" href="#top">Abdul Rehman</a>
   <nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="top">
-  <section class="intro">
-    <h1>I build and look after web apps that people use at work.</h1>
-    <p>I'm a full-stack developer in Lahore. I work remotely for Cobb UK, where I manage the company's website, CRM, dashboard and MySQL database. I also take on small freelance projects.</p>
-    <p class="links"><a class="button" href="mailto:happyrehman786@gmail.com">Email me</a><a href="AbdulRehman_cv.pdf">Read my CV (PDF)</a></p>
+  <section class="hero">
+    <svg class="kites" aria-hidden="true"></svg>
+    <div class="wide intro">
+      <h1>I build web apps and keep them running.</h1>
+      <p>I'm a full-stack developer in Lahore. I manage the website, CRM, dashboard and database for Cobb UK, and take on freelance projects, new or already started.</p>
+      <p class="links"><a class="button" href="mailto:happyrehman786@gmail.com">Email me</a><a class="button clear glass" href="AbdulRehman_cv.pdf">Read my CV (PDF)</a></p>
+    </div>
+    <div class="skyline day" aria-hidden="true"></div>
+    <div class="wide"><div class="offer glass">
+      <h2>What I can build for you</h2>
+      <ul>
+        <li>Web apps and websites from scratch, front end and back end</li>
+        <li>Python projects: APIs, automation scripts and chatbots</li>
+        <li>Dashboards, CRMs and admin panels</li>
+        <li>API and webhook integrations</li>
+        <li>Fixes and new features for an app you already have</li>
+      </ul>
+    </div></div>
   </section>
 
-  <section id="work" aria-labelledby="work-h">
+  <section id="work" class="wide" aria-labelledby="work-h">
     <h2 id="work-h">Projects</h2>
 
-    <article class="lead">
+    <article class="chatbot">
+      <img src="img/support-chatbot.jpg" width="1600" height="961" alt="Glass-style support chat open over a sample outdoor store, answering a question about returns">
+      <div class="cols">
+        <div>
+          <h3>Support Chatbot</h3>
+          <p class="kind">Personal project, shown with sample data</p>
+        </div>
+        <div>
+          <p>A chat widget that a business adds to its website with one script tag. It answers from the business's own help articles, and passes the question to a person when it can't help.</p>
+          <p>Staff get an admin area for articles, conversations and tickets, plus a list of questions the bot couldn't answer.</p>
+          <p class="kind">Python, FastAPI, SQLite, JavaScript</p>
+          <p><a href="https://github.com/abdulrahmankashif/support-chatbot">See the code</a></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="ortho">
       <div>
         <h3>OrthoVise-AI</h3>
         <p class="kind">Final-year university project, team of two. I wrote the backend and code.</p>
-      </div>
-      <div>
         <p>A web platform for orthopedic rehabilitation. Physicians set exercises with safe joint-angle limits. Patients do them in front of a camera, and the system records range of motion, reps and progress.</p>
-        <ul>
-          <li>Separate areas for admins, physicians and patients, with access checked on the server</li>
-          <li>Movement tracking in the browser, with no special equipment</li>
-          <li>AI results shown as estimates for the physician to review, not a medical assessment</li>
-        </ul>
-        <p class="stack">Next.js, Express, TypeScript, PostgreSQL, Firebase Auth, FastAPI, PyTorch, MediaPipe</p>
+        <p>Admins, physicians and patients each get their own area, with access checked on the server. AI results are shown as estimates for the physician to review, not a medical assessment.</p>
+        <p class="kind">Next.js, Express, TypeScript, PostgreSQL, Firebase Auth, FastAPI, PyTorch, MediaPipe</p>
         <p><a href="https://orthovise.site">Visit orthovise.site</a></p>
       </div>
+      <figure class="knee">
+        <svg viewBox="0 0 420 330" aria-hidden="true">
+          <path class="range" d=""/><path class="arc" d=""/>
+          <path class="limb" d="M70 130H220"/><g class="shin"><path class="limb" d="M220 130H362"/><path class="limb" d="M362 130V96"/></g>
+          <circle class="joint" cx="70" cy="130" r="9"/><circle class="joint" cx="220" cy="130" r="13"/><g class="shin"><circle class="joint" cx="362" cy="130" r="9"/></g>
+        </svg>
+        <p class="reading"><output for="bend">60°</output> <span role="status">Within the limit</span></p>
+        <label for="bend">Bend the knee</label>
+        <input id="bend" type="range" min="0" max="135" value="60">
+        <figcaption>A sketch of the idea, not a screenshot: a physician sets a limit of 100°, and the app tells the patient when they go past it.</figcaption>
+      </figure>
     </article>
 
-    <article class="shot">
-      <img src="img/support-chatbot.jpg" width="1400" height="875" alt="Support chat open on a sample store website, answering a question about returns">
-      <div>
-        <h3>Support Chatbot</h3>
-        <p class="kind">Personal project, shown with sample data</p>
-        <p>A chat widget that a business adds to its website with one script tag. It answers from the business's own help articles, and passes the question to a person when it can't help.</p>
-        <p>Staff get an admin area for articles, conversations and tickets, plus a list of questions the bot couldn't answer.</p>
-        <p class="stack">Python, FastAPI, SQLite, JavaScript</p>
-        <p><a href="https://github.com/abdulrahmankashif/support-chatbot">See the code</a></p>
-      </div>
-    </article>
-
-    <article class="shot">
-      <img src="img/webhook-relay.jpg" width="1400" height="875" loading="lazy" alt="Webhook Relay dashboard listing delivered and failed events, with replay buttons">
+    <article class="relay">
+      <img src="img/webhook-relay.jpg" width="1600" height="1064" loading="lazy" alt="Webhook Relay dashboard listing delivered and failed events, with replay buttons">
       <div>
         <h3>Webhook Relay</h3>
         <p class="kind">Personal project, shown with sample data</p>
         <p>Sits between a service that sends events and the app that needs them, so nothing is lost when the app is down or handled twice when an event repeats.</p>
         <p>It checks signatures, removes duplicates, retries with longer waits, and lets staff replay failures.</p>
-        <p class="stack">TypeScript, Node.js, SQLite</p>
+        <p class="kind">TypeScript, Node.js, SQLite</p>
         <p><a href="https://github.com/abdulrahmankashif/webhook-relay">See the code</a></p>
       </div>
     </article>
   </section>
 
-  <section id="experience" aria-labelledby="exp-h">
+  <section id="experience" class="wide" aria-labelledby="exp-h">
     <h2 id="exp-h">Experience</h2>
     <dl class="jobs">
       <div><dt>Cobb UK<span>May 2026 to present</span></dt><dd><strong>Software Engineer, remote.</strong> I manage the website, CRM and dashboard, maintain the PHP application and its MySQL database, and look after hosting through DirectAdmin.</dd></div>
@@ -77,12 +102,16 @@
     <p class="tools"><strong>I work with</strong> PHP, MySQL, JavaScript, TypeScript, Node.js, React, Next.js, Python, FastAPI, PostgreSQL and Git.</p>
   </section>
 
-  <section id="contact" class="contact" aria-labelledby="con-h">
-    <h2 id="con-h">Need something fixed or built?</h2>
-    <p>Send me the problem in a few lines, with a link or a screenshot. I'll tell you whether I can help and how I'd start.</p>
-    <p class="links"><a class="button" href="mailto:happyrehman786@gmail.com">happyrehman786@gmail.com</a><a href="https://github.com/abdulrahmankashif">GitHub</a><a href="https://www.linkedin.com/in/abdul-rahman-087aa3233/">LinkedIn</a></p>
+  <section id="contact" class="evening" aria-labelledby="con-h">
+    <div class="wide"><div class="ask glass">
+      <h2 id="con-h">Tell me what you need built or fixed.</h2>
+      <p>A few lines is enough, with a link or a screenshot if you have one. I'll tell you whether I can help and how I'd start.</p>
+      <p class="links"><a class="button" href="mailto:happyrehman786@gmail.com">happyrehman786@gmail.com</a><a href="https://github.com/abdulrahmankashif">GitHub</a><a href="https://www.linkedin.com/in/abdul-rahman-087aa3233/">LinkedIn</a></p>
+    </div></div>
+    <div class="skyline night" aria-hidden="true"></div>
+    <footer class="wide">Abdul Rehman, Lahore, Pakistan</footer>
   </section>
 </main>
-<footer>Abdul Rehman, Lahore, Pakistan</footer>
+<script src="site.js" defer></script>
 </body>
 </html>
