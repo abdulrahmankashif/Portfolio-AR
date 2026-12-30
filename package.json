@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-ar",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/stack.js --bundle --minify --format=iife --outfile=stack.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
